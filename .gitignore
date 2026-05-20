@@ -1,0 +1,4 @@
+venv/
+**/venv/
+vendas_eletronicos.xlsx/
+**/vendas_eletronicos.xlsx/
